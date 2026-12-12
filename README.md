@@ -13,7 +13,6 @@ What counts here is what turns out useful. What shipped, who uses it, and how it
   - [SECURITY.md](SECURITY.md)
   - [SUPPORT.md](SUPPORT.md)
   - [PULL_REQUEST_TEMPLATE.md](PULL_REQUEST_TEMPLATE.md)
-  - [ISSUE_TEMPLATE/](ISSUE_TEMPLATE/)
 
 ## How work here is judged
 
