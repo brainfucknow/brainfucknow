@@ -6,13 +6,13 @@ What counts here is what turns out useful. What shipped, who uses it, and how it
 
 ## What's in here
 
-- [profile/README.md](profile/README.md), the account profile README
-- Default community health files used across repos in this account:
-  - [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)
-  - [CONTRIBUTING.md](CONTRIBUTING.md)
-  - [SECURITY.md](SECURITY.md)
-  - [SUPPORT.md](SUPPORT.md)
-  - [PULL_REQUEST_TEMPLATE.md](PULL_REQUEST_TEMPLATE.md)
+Default community health files used across repos in this account:
+
+- [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)
+- [CONTRIBUTING.md](CONTRIBUTING.md)
+- [SECURITY.md](SECURITY.md)
+- [SUPPORT.md](SUPPORT.md)
+- [PULL_REQUEST_TEMPLATE.md](PULL_REQUEST_TEMPLATE.md)
 
 ## How work here is judged
 
